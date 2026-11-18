@@ -1,0 +1,13 @@
+h2 {
+color: black;
+background-color: cornsilk;
+font-size: 30px;
+font-family: cursive;
+font-weight: lighter;
+font-style: italic;
+text-shadow: 3px 3px 3px grey;
+text-align: center;
+}
+.section-head {
+color: brown;
+}
